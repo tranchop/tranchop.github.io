@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pedro H. Trancho — Bioinformatics</title>
-<meta name="description" content="Portfolio of Pedro H. Trancho: transcriptomics, differential expression and reproducible bioinformatics analyses.">
+<title>Pedro H. Trancho — Data Analyst</title>
+<meta name="description" content="Portfolio of Pedro H. Trancho, data analyst with a biomedical background: SQL, Python, Power BI, health data and bioinformatics.">
 <style>
 :root{
   --ink:#1d1d1f; --ink2:#515154; --ink3:#86868b;
@@ -105,11 +105,12 @@ h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.03em;line-height:1.08;font-we
 .shots .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 
 .project+.project{margin-top:20px}
-.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.next{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
 .next .glass{padding:24px;border-radius:var(--r-md)}
 .next h4{font-size:18px;letter-spacing:-.01em;margin-bottom:6px}
 .next p{font-size:15px;color:var(--ink2)}
-.next .st{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--ink3)}
+.next .more{position:relative;display:inline-block;margin-top:14px;font-size:15px;font-weight:600;color:#0062c4}
+.group{font-size:26px;letter-spacing:-.02em;margin:56px 0 20px}
 
 /* Skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -117,6 +118,9 @@ h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.03em;line-height:1.08;font-we
 .skills h3{font-size:19px;margin-bottom:14px;letter-spacing:-.01em}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pills span{font-size:14px;padding:6px 13px;border-radius:var(--r-pill);background:rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+
+.skills p{font-size:16px;color:var(--ink2)}
+.skills p.meta{font-size:14px;margin:-8px 0 12px}
 
 /* Contact */
 .contact{text-align:center;padding:56px 32px}
@@ -134,7 +138,8 @@ footer{text-align:center;color:var(--ink3);font-size:14px;padding:40px 0 56px}
 @media (max-width:860px){
   .about,.project,.next,.skills{grid-template-columns:1fr}
   .project .txt{padding:28px}
-  nav a{padding:8px 11px;font-size:13px}
+  nav a{padding:8px 7px;font-size:13px}
+  nav a[href="#top"]{display:none}
   section{padding:48px 0}
 }
 </style>
@@ -145,24 +150,26 @@ footer{text-align:center;color:var(--ink3);font-size:14px;padding:40px 0 56px}
 <nav class="glass" aria-label="Main">
   <a href="#top" aria-current="true">Home</a>
   <a href="#about">About</a>
-  <a href="#work">Work</a>
+  <a href="#work">Projects</a>
+  <a href="#experience">Experience</a>
   <a href="#skills">Skills</a>
   <a href="#contact">Contact</a>
 </nav>
 
 <main id="top">
   <header class="hero">
-    <h1>Reading biology in the data.</h1>
-    <p class="lead">I'm Pedro H. Trancho. I analyze public transcriptomics data and keep every step reproducible.</p>
+    <h1>Data analyst, trained in the lab.</h1>
+    <p class="lead">I'm Pedro H. Trancho. I use SQL, Python and Power BI to answer questions about health, operations and biology.</p>
     <div class="cta">
-      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn primary" href="#work">See my projects</a>
       <a class="btn glass" href="https://github.com/tranchop" rel="noopener">GitHub profile</a>
     </div>
     <div class="hero-chips">
-      <span class="chip glass">RNA-seq</span>
-      <span class="chip glass">Differential expression</span>
-      <span class="chip glass">Pathway enrichment</span>
+      <span class="chip glass">SQL</span>
       <span class="chip glass">Python and R</span>
+      <span class="chip glass">Power BI and Excel</span>
+      <span class="chip glass">Health data</span>
+      <span class="chip glass">Bioinformatics</span>
     </div>
   </header>
 
@@ -170,21 +177,47 @@ footer{text-align:center;color:var(--ink3);font-size:14px;padding:40px 0 56px}
     <h2>About</h2>
     <div class="about">
       <div class="card glass">
-        <p>I work in bioinformatics with a focus on gene expression. I like questions where the experimental design matters as much as the statistics.</p>
-        <p>I am applying to PhD programs and to bioinformatics and health data science roles. My projects are public, documented and runnable from scratch.</p>
+        <p>I am a biomedical scientist with postgraduate training in Databases and Business Intelligence. I have built KPIs and reports for a clinic and worked in a laboratory running about 60,000 tests a day.</p>
+        <p>I am looking for data analyst roles, in health or any other sector. I also do bioinformatics, with a focus on gene expression. I speak Portuguese and fluent English.</p>
       </div>
       <div class="stats">
-        <div class="stat glass" style="border-radius:var(--r-md)"><b>Open data</b><span>Every project starts from a public dataset: GEO or DATASUS.</span></div>
+        <div class="stat glass" style="border-radius:var(--r-md)"><b>Open data</b><span>The analyses below start from public datasets: DATASUS and GEO.</span></div>
         <div class="stat glass" style="border-radius:var(--r-md)"><b>Reproducible</b><span>Scripts, environments and results live in the repository.</span></div>
-        <div class="stat glass" style="border-radius:var(--r-md)"><b>Honest limits</b><span>Each README states what the analysis cannot show.</span></div>
+        <div class="stat glass" style="border-radius:var(--r-md)"><b>Honest limits</b><span>Each analysis states what it cannot show.</span></div>
       </div>
     </div>
   </section>
 
   <section id="work">
-    <h2>Work</h2>
-    <p class="sub">Projects built from public data, with code, figures and written conclusions.</p>
+    <h2>Projects</h2>
+    <p class="sub">Each one has public code. The analyses include figures and written conclusions.</p>
 
+    <article class="project glass">
+      <div class="txt">
+        <span class="tag">Public health data · SIH/DATASUS</span>
+        <h3>Mental health admissions in São Paulo before and after the pandemic</h3>
+        <p>How did SUS hospital admissions for mood, anxiety and stress disorders (ICD-10 F30–F48) change after March 2020?</p>
+        <ul class="facts">
+          <li><b>35% drop</b> at the break: 466 fewer admissions per month (95% CI 381 to 551), against a pre-pandemic mean of 1,333.</li>
+          <li><b>Uneven impact.</b> Depression and anxiety fell most, as did people under 40; bipolar and mania admissions fell least.</li>
+          <li><b>Partial recovery.</b> Volume returned to 2019 levels by 2023 but stayed below the earlier growth trend.</li>
+          <li><b>Reads as access, not illness.</b> Hospital records measure service use, so the README lists the limits of that reading.</li>
+          <li><b>Stack:</b> PySUS, DuckDB, statsmodels, Python. 130,000 admissions, 2017 to 2024.</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/tranchop/datasus-saude-mental-sp" rel="noopener">View repository</a>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="assets/sih_its_total.png" alt="Monthly SUS admissions for F30 to F48 in São Paulo with interrupted time series fit and counterfactual" loading="lazy"><figcaption>Monthly admissions, fitted model and counterfactual</figcaption></figure>
+        <figure class="shot"><img src="assets/sih_groups.png" alt="Admissions by diagnostic group: depression, mania and bipolar, anxiety and stress" loading="lazy"><figcaption>By diagnostic group</figcaption></figure>
+      </div>
+    </article>
+
+    <div class="next">
+      <div class="glass"><h4>São José dos Campos bus times</h4><p>Timetables from the city's official PDFs, structured into an offline web app that shows the next departures.</p><a class="more" href="https://github.com/tranchop/onibus-sjc" rel="noopener">View repository</a></div>
+      <div class="glass"><h4>Scout library manager</h4><p>Relational SQLite database for books, users and loans, with a Streamlit interface and Plotly charts.</p><a class="more" href="https://github.com/tranchop/biblioteca-escoteira" rel="noopener">View repository</a></div>
+    </div>
+
+    <h3 class="group">Bioinformatics</h3>
     <article class="project glass">
       <div class="txt">
         <span class="tag">RNA-seq reanalysis · GSE330109</span>
@@ -229,48 +262,42 @@ footer{text-align:center;color:var(--ink3);font-size:14px;padding:40px 0 56px}
       </div>
     </article>
 
-    <article class="project glass">
-      <div class="txt">
-        <span class="tag">Public health data · SIH/DATASUS</span>
-        <h3>Mental health admissions in São Paulo before and after the pandemic</h3>
-        <p>How did SUS hospital admissions for mood, anxiety and stress disorders (ICD-10 F30–F48) change after March 2020?</p>
-        <ul class="facts">
-          <li><b>35% drop</b> at the break: 466 fewer admissions per month (95% CI 381 to 551), against a pre-pandemic mean of 1,333.</li>
-          <li><b>Uneven impact.</b> Depression and anxiety fell most, as did people under 40; bipolar and mania admissions fell least.</li>
-          <li><b>Partial recovery.</b> Volume returned to 2019 levels by 2023 but stayed below the earlier growth trend.</li>
-          <li><b>Reads as access, not illness.</b> Hospital records measure service use, so the README lists the limits of that reading.</li>
-          <li><b>Stack:</b> PySUS, DuckDB, statsmodels, Python. 130,000 admissions, 2017 to 2024.</li>
-        </ul>
-        <a class="btn primary" href="https://github.com/tranchop/datasus-saude-mental-sp" rel="noopener">View repository</a>
-      </div>
-      <div class="shots">
-        <figure class="shot"><img src="assets/sih_its_total.png" alt="Monthly SUS admissions for F30 to F48 in São Paulo with interrupted time series fit and counterfactual" loading="lazy"><figcaption>Monthly admissions, fitted model and counterfactual</figcaption></figure>
-        <figure class="shot"><img src="assets/sih_groups.png" alt="Admissions by diagnostic group: depression, mania and bipolar, anxiety and stress" loading="lazy"><figcaption>By diagnostic group</figcaption></figure>
-      </div>
-    </article>
-
+    <h3 class="group">Planned</h3>
     <div class="next">
-      <div class="glass"><h4>Sex × stress interaction</h4><p>Test whether the response differs between males and females.</p><span class="st">Planned</span></div>
-      <div class="glass"><h4>Quarto report with renv</h4><p>Package the analysis as one rendered, locked-environment report.</p><span class="st">Planned</span></div>
+      <div class="glass"><h4>Hospital admissions dashboard</h4><p>Power BI report on DATASUS data: rates, length of stay and cost.</p></div>
+      <div class="glass"><h4>Insurance claim denials</h4><p>SQL indicators by payer and denial reason, built on synthetic billing data.</p></div>
+      <div class="glass"><h4>Sex × stress interaction</h4><p>Test whether the RNA-seq response differs between males and females.</p></div>
+      <div class="glass"><h4>Quarto report with renv</h4><p>Package the RNA-seq analysis as one rendered, locked-environment report.</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">Where I learned what the numbers mean to the people using them.</p>
+    <div class="skills">
+      <div class="glass"><h3>Administrative Coordinator</h3><p class="meta">Clínica Núcleo Terapêutico · Mar 2025 to Aug 2026</p><p>Built KPIs and reports in Excel and Power BI for management decisions. Ran health insurance billing (TISS/TUSS) and tracked claim denials.</p></div>
+      <div class="glass"><h3>Laboratory Analyst</h3><p class="meta">Dasa · Jun 2024 to Feb 2025</p><p>Worked in a routine of about 60,000 tests a day under quality control and turnaround targets. Handled nonconformities and sample traceability.</p></div>
+      <div class="glass"><h3>Clinical Analysis and Audit Intern</h3><p class="meta">HMTJ and CDLAB · Jan to Jun 2023</p><p>Supported process and traceability audits in an accredited laboratory (PALC/ONA).</p></div>
     </div>
   </section>
 
   <section id="skills">
     <h2>Skills</h2>
-    <p class="sub">Tools I use in the projects above.</p>
+    <p class="sub">From the projects above, my work and my postgraduate training.</p>
     <div class="skills">
-      <div class="glass"><h3>Analysis</h3><div class="pills"><span>Bulk RNA-seq</span><span>DESeq2 / PyDESeq2</span><span>GSEA</span><span>PCA and QC</span><span>Interrupted time series</span></div></div>
-      <div class="glass"><h3>Languages</h3><div class="pills"><span>Python</span><span>R</span><span>Bash</span><span>SQL / DuckDB</span><span>pandas</span><span>ggplot2</span></div></div>
-      <div class="glass"><h3>Practice</h3><div class="pills"><span>Git and GitHub</span><span>Reproducible scripts</span><span>Bioconductor</span><span>GEO data</span><span>DATASUS</span></div></div>
+      <div class="glass"><h3>Data and BI</h3><div class="pills"><span>SQL</span><span>PostgreSQL</span><span>DuckDB</span><span>Python</span><span>pandas</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>VBA</span></div></div>
+      <div class="glass"><h3>Analysis</h3><div class="pills"><span>R</span><span>ggplot2</span><span>Interrupted time series</span><span>Regression</span><span>PCA and QC</span><span>Bulk RNA-seq</span><span>DESeq2 / PyDESeq2</span><span>GSEA</span></div></div>
+      <div class="glass"><h3>Practice</h3><div class="pills"><span>ETL</span><span>Git and GitHub</span><span>Bash</span><span>Reproducible scripts</span><span>Lean Six Sigma Green Belt</span><span>DATASUS</span><span>GEO and Bioconductor</span></div></div>
     </div>
   </section>
 
   <section id="contact">
     <div class="contact glass">
       <h2>Let's talk.</h2>
-      <p class="sub">Open to PhD opportunities and bioinformatics roles.</p>
+      <p class="sub">Open to data analyst roles, on site in Brazil or remote, and to bioinformatics work.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:pedro.h.trancho@gmail.com">Send an email</a>
+        <a class="btn glass" href="https://www.linkedin.com/in/pedro-trancho" rel="noopener">LinkedIn</a>
         <a class="btn glass" href="https://github.com/tranchop" rel="noopener">GitHub</a>
       </div>
     </div>
@@ -283,7 +310,7 @@ footer{text-align:center;color:var(--ink3);font-size:14px;padding:40px 0 56px}
 const links=[...document.querySelectorAll('nav a')];
 const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute('aria-current'));map.get(e.target.id)?.setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -50% 0px'});
-['top','about','work','skills','contact'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
+['top','about','work','experience','skills','contact'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
 </script>
 </body>
 </html>
