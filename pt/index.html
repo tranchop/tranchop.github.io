@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro H. Trancho — Analista de Dados</title>
+<meta name="description" content="Portfólio de Pedro H. Trancho, analista de dados com formação em Biomedicina: SQL, Python, Power BI, dados de saúde e bioinformática.">
+<link rel="alternate" hreflang="en" href="https://tranchop.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://tranchop.github.io/pt/">
+<link rel="alternate" hreflang="x-default" href="https://tranchop.github.io/">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<nav class="glass" aria-label="Principal">
+  <a href="#top" aria-current="true">Início</a>
+  <a href="#about">Sobre</a>
+  <a href="#work">Projetos</a>
+  <a href="#experience">Experiência</a>
+  <a href="#skills">Habilidades</a>
+  <a href="#contact">Contato</a>
+</nav>
+
+<a class="lang glass" href="../" lang="en" hreflang="en">English</a>
+
+<main id="top">
+  <header class="hero">
+    <h1>Analista de dados, formado no laboratório.</h1>
+    <p class="lead">Sou Pedro H. Trancho. Uso SQL, Python e Power BI para responder perguntas sobre saúde, operações e biologia.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">Ver projetos</a>
+      <a class="btn glass" href="https://github.com/tranchop" rel="noopener">Perfil no GitHub</a>
+    </div>
+    <div class="hero-chips">
+      <span class="chip glass">SQL</span>
+      <span class="chip glass">Python e R</span>
+      <span class="chip glass">Power BI e Excel</span>
+      <span class="chip glass">Dados de saúde</span>
+      <span class="chip glass">Bioinformática</span>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>Sobre</h2>
+    <div class="about">
+      <div class="card glass">
+        <p>Sou biomédico, com pós-graduação em Banco de Dados e Business Intelligence. Já criei indicadores e relatórios para a gestão de uma clínica e trabalhei em um laboratório com cerca de 60 mil exames por dia.</p>
+        <p>Busco vagas de analista de dados, na saúde ou em outros setores. Também atuo em bioinformática, com foco em expressão gênica. Falo inglês fluente.</p>
+      </div>
+      <div class="stats">
+        <div class="stat glass" style="border-radius:var(--r-md)"><b>Dados abertos</b><span>As análises abaixo partem de bases públicas: DATASUS e GEO.</span></div>
+        <div class="stat glass" style="border-radius:var(--r-md)"><b>Reprodutível</b><span>Scripts, ambientes e resultados ficam no repositório.</span></div>
+        <div class="stat glass" style="border-radius:var(--r-md)"><b>Limites claros</b><span>Cada análise diz o que não consegue mostrar.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Projetos</h2>
+    <p class="sub">Todos têm código público. As análises trazem figuras e conclusões escritas.</p>
+
+    <article class="project glass">
+      <div class="txt">
+        <span class="tag">Dados de saúde pública · SIH/DATASUS</span>
+        <h3>Internações por saúde mental em São Paulo antes e depois da pandemia</h3>
+        <p>Como mudaram as internações no SUS por transtornos de humor, ansiedade e estresse (CID-10 F30–F48) depois de março de 2020?</p>
+        <ul class="facts">
+          <li><b>Queda de 35%</b> em março de 2020: 466 internações a menos por mês (IC 95%: 381 a 551), contra uma média de 1.333 antes da pandemia.</li>
+          <li><b>Impacto desigual.</b> Depressão e ansiedade caíram mais, assim como os menores de 40 anos. Transtorno bipolar e mania caíram menos.</li>
+          <li><b>Recuperação parcial.</b> O volume voltou ao nível de 2019 em 2023, mas ficou abaixo da tendência anterior de crescimento.</li>
+          <li><b>Mede acesso, não adoecimento.</b> Registros hospitalares medem uso do serviço, e o README lista os limites dessa leitura.</li>
+          <li><b>Stack:</b> PySUS, DuckDB, statsmodels, Python. 130 mil internações, de 2017 a 2024.</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/tranchop/datasus-saude-mental-sp" rel="noopener">Ver repositório</a>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="../assets/sih_its_total_pt.png" alt="Internações mensais no SUS por F30 a F48 em São Paulo, com modelo de série temporal interrompida e contrafactual" loading="lazy"><figcaption>Internações mensais, modelo ajustado e contrafactual</figcaption></figure>
+        <figure class="shot"><img src="../assets/sih_groups_pt.png" alt="Internações por grupo diagnóstico: depressão, mania e bipolar, ansiedade e estresse" loading="lazy"><figcaption>Por grupo diagnóstico</figcaption></figure>
+      </div>
+    </article>
+
+    <div class="next">
+      <div class="glass"><h4>Horários de ônibus de São José dos Campos</h4><p>Horários dos PDFs oficiais da Prefeitura, estruturados em um app web que funciona sem internet e mostra as próximas saídas.</p><a class="more" href="https://github.com/tranchop/onibus-sjc" rel="noopener">Ver repositório</a></div>
+      <div class="glass"><h4>Gestão de biblioteca escoteira</h4><p>Banco relacional em SQLite com livros, usuários e empréstimos, interface em Streamlit e gráficos em Plotly.</p><a class="more" href="https://github.com/tranchop/biblioteca-escoteira" rel="noopener">Ver repositório</a></div>
+    </div>
+
+    <h3 class="group">Bioinformática</h3>
+    <article class="project glass">
+      <div class="txt">
+        <span class="tag">Reanálise de RNA-seq · GSE330109</span>
+        <h3>Estresse crônico por contenção na habênula de camundongos</h3>
+        <p>O estresse crônico por contenção altera a expressão gênica na habênula, em comparação com camundongos que passaram pelo mesmo manuseio e teste comportamental?</p>
+        <ul class="facts">
+          <li><b>Confundidor identificado.</b> O grupo naïve se separa no PC1 (59,7% da variância), por isso comparei o estresse com os controles testados.</li>
+          <li><b>33 genes</b> diferem com padj &lt; 0,05, incluindo os alvos de glicocorticoide <i>Fkbp5</i>, <i>Sgk1</i> e <i>Ddit4</i>.</li>
+          <li><b>GSEA</b> aponta para tradução mitocondrial, fosforilação oxidativa e biogênese de ribossomos.</li>
+          <li><b>Stack:</b> PyDESeq2, clusterProfiler, Python, R.</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/tranchop/rnaseq-crs-habenula" rel="noopener">Ver repositório</a>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="../assets/03_volcano.png" alt="Volcano plot da expressão diferencial, estresse versus controles testados" loading="lazy"><figcaption>Volcano plot, estresse vs controles testados</figcaption></figure>
+        <div class="row">
+          <figure class="shot"><img src="../assets/01_pca.png" alt="PCA com o grupo naïve separado dos outros dois grupos" loading="lazy"><figcaption>PCA de todas as amostras</figcaption></figure>
+          <figure class="shot"><img src="../assets/05_gsea_go_bp.png" alt="GSEA de termos GO de processo biológico" loading="lazy"><figcaption>GSEA, GO Biological Process</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="project glass">
+      <div class="txt">
+        <span class="tag">Validação entre estudos · GSE295999</span>
+        <h3>Teste do sinal de glicocorticoide com dexametasona</h3>
+        <p>Os genes induzidos pelo estresse crônico na habênula de camundongos respondem a um agonista direto do receptor de glicocorticoide em células humanas A549?</p>
+        <ul class="facts">
+          <li><b>4 de 4 alvos confirmados.</b> <i>FKBP5</i>, <i>SGK1</i>, <i>DDIT4</i> e <i>NFKBIA</i> são induzidos pela dexametasona.</li>
+          <li><b>7 de 13</b> genes induzidos pelo estresse são compartilhados, contra 1,3 esperado ao acaso. A maior parte vem dos quatro alvos já conhecidos.</li>
+          <li><b>Sem concordância no genoma todo.</b> Em 10.426 genes, a concordância não supera a de rótulos embaralhados.</li>
+          <li><b>Stack:</b> limma, fgsea, babelgene, Python, R.</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/tranchop/glucocorticoid-signature-validation" rel="noopener">Ver repositório</a>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="../assets/gc_scatter.png" alt="Dispersão de log2 fold change, estresse crônico versus dexametasona, com os genes compartilhados identificados" loading="lazy"><figcaption>Fold changes, estresse vs dexametasona</figcaption></figure>
+        <div class="row">
+          <figure class="shot"><img src="../assets/gc_venn.png" alt="Diagramas de Venn dos genes compartilhados entre as assinaturas de estresse e dexametasona" loading="lazy"><figcaption>Genes compartilhados</figcaption></figure>
+          <figure class="shot"><img src="../assets/gc_heatmap.png" alt="Heatmap dos alvos do receptor de glicocorticoide nos dois estudos" loading="lazy"><figcaption>Alvos do receptor nos dois estudos</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <h3 class="group">Planejados</h3>
+    <div class="next">
+      <div class="glass"><h4>Painel de internações hospitalares</h4><p>Relatório em Power BI com dados do DATASUS: taxas, permanência e custo.</p></div>
+      <div class="glass"><h4>Glosas de convênios</h4><p>Indicadores em SQL por operadora e motivo de glosa, com dados sintéticos de faturamento.</p></div>
+      <div class="glass"><h4>Interação sexo × estresse</h4><p>Testar se a resposta no RNA-seq difere entre machos e fêmeas.</p></div>
+      <div class="glass"><h4>Relatório em Quarto com renv</h4><p>Reunir a análise de RNA-seq em um relatório único, com ambiente travado.</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experiência</h2>
+    <p class="sub">Onde aprendi o que os números significam para quem os usa.</p>
+    <div class="skills">
+      <div class="glass"><h3>Coordenador Administrativo</h3><p class="meta">Clínica Núcleo Terapêutico · mar/2025 a ago/2026</p><p>Criei indicadores e relatórios em Excel e Power BI para decisões da gestão. Gerenciei o faturamento de convênios (TISS/TUSS), com controle de glosas.</p></div>
+      <div class="glass"><h3>Analista de Laboratório</h3><p class="meta">Dasa · jun/2024 a fev/2025</p><p>Atuei em rotina de cerca de 60 mil exames por dia, com controle de qualidade e metas de prazo. Tratei não conformidades e rastreabilidade de amostras.</p></div>
+      <div class="glass"><h3>Estagiário de Análises Clínicas e Auditoria</h3><p class="meta">HMTJ e CDLAB · jan a jun/2023</p><p>Apoiei auditorias de processo e rastreabilidade em laboratório acreditado (PALC/ONA).</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Habilidades</h2>
+    <p class="sub">Dos projetos acima, do meu trabalho e da pós-graduação.</p>
+    <div class="skills">
+      <div class="glass"><h3>Dados e BI</h3><div class="pills"><span>SQL</span><span>PostgreSQL</span><span>DuckDB</span><span>Python</span><span>pandas</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>VBA</span></div></div>
+      <div class="glass"><h3>Análise</h3><div class="pills"><span>R</span><span>ggplot2</span><span>Série temporal interrompida</span><span>Regressão</span><span>PCA e controle de qualidade</span><span>Bulk RNA-seq</span><span>DESeq2 / PyDESeq2</span><span>GSEA</span></div></div>
+      <div class="glass"><h3>Prática</h3><div class="pills"><span>ETL</span><span>Git e GitHub</span><span>Bash</span><span>Scripts reprodutíveis</span><span>Lean Six Sigma Green Belt</span><span>DATASUS</span><span>GEO e Bioconductor</span></div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact glass">
+      <h2>Vamos conversar.</h2>
+      <p class="sub">Aberto a vagas de analista de dados, presenciais no Brasil ou remotas, e a trabalhos em bioinformática.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:pedro.h.trancho@gmail.com">Enviar e-mail</a>
+        <a class="btn glass" href="https://www.linkedin.com/in/pedro-trancho" rel="noopener">LinkedIn</a>
+        <a class="btn glass" href="https://github.com/tranchop" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Pedro H. Trancho</footer>
+
+<script>
+// Destaca no menu a seção visível
+const links=[...document.querySelectorAll('nav a')];
+const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute('aria-current'));map.get(e.target.id)?.setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -50% 0px'});
+['top','about','work','experience','skills','contact'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
+</script>
+</body>
+</html>
