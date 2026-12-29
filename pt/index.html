@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pedro H. Trancho — Analista de Dados</title>
-<meta name="description" content="Portfólio de Pedro H. Trancho, analista de dados com formação em Biomedicina: SQL, Python, Power BI, dados de saúde e bioinformática.">
+<meta name="description" content="Portfólio de Pedro H. Trancho, analista de dados: SQL, Python, Power BI, estatística e bioinformática.">
 <link rel="alternate" hreflang="en" href="https://tranchop.github.io/">
 <link rel="alternate" hreflang="pt-BR" href="https://tranchop.github.io/pt/">
 <link rel="alternate" hreflang="x-default" href="https://tranchop.github.io/">
@@ -17,7 +17,6 @@
   <a href="#top" aria-current="true">Início</a>
   <a href="#about">Sobre</a>
   <a href="#work">Projetos</a>
-  <a href="#experience">Experiência</a>
   <a href="#skills">Habilidades</a>
   <a href="#contact">Contato</a>
 </nav>
@@ -26,8 +25,8 @@
 
 <main id="top">
   <header class="hero">
-    <h1>Analista de dados, formado no laboratório.</h1>
-    <p class="lead">Sou Pedro H. Trancho. Uso SQL, Python e Power BI para responder perguntas sobre saúde, operações e biologia.</p>
+    <h1>Analista de dados que mostra o método.</h1>
+    <p class="lead">Sou Pedro H. Trancho. Uso SQL, Python e Power BI para transformar dados brutos em respostas que dá para conferir.</p>
     <div class="cta">
       <a class="btn primary" href="#work">Ver projetos</a>
       <a class="btn glass" href="https://github.com/tranchop" rel="noopener">Perfil no GitHub</a>
@@ -36,7 +35,7 @@
       <span class="chip glass">SQL</span>
       <span class="chip glass">Python e R</span>
       <span class="chip glass">Power BI e Excel</span>
-      <span class="chip glass">Dados de saúde</span>
+      <span class="chip glass">Estatística</span>
       <span class="chip glass">Bioinformática</span>
     </div>
   </header>
@@ -45,8 +44,8 @@
     <h2>Sobre</h2>
     <div class="about">
       <div class="card glass">
-        <p>Sou biomédico, com pós-graduação em Banco de Dados e Business Intelligence. Já criei indicadores e relatórios para a gestão de uma clínica e trabalhei em um laboratório com cerca de 60 mil exames por dia.</p>
-        <p>Busco vagas de analista de dados, na saúde ou em outros setores. Também atuo em bioinformática, com foco em expressão gênica. Falo inglês fluente.</p>
+        <p>Sou analista de dados, com pós-graduação em Banco de Dados e Business Intelligence e graduação em Biomedicina. Levo uma pergunta dos dados brutos a um resultado claro: extração, limpeza, análise e gráficos.</p>
+        <p>Busco vagas de analista de dados em qualquer setor. Também atuo em bioinformática, com foco em expressão gênica. Falo inglês fluente.</p>
       </div>
       <div class="stats">
         <div class="stat glass" style="border-radius:var(--r-md)"><b>Dados abertos</b><span>As análises abaixo partem de bases públicas: DATASUS e GEO.</span></div>
@@ -62,7 +61,7 @@
 
     <article class="project glass">
       <div class="txt">
-        <span class="tag">Dados de saúde pública · SIH/DATASUS</span>
+        <span class="tag">Análise de série temporal · SIH/DATASUS</span>
         <h3>Internações por saúde mental em São Paulo antes e depois da pandemia</h3>
         <p>Como mudaram as internações no SUS por transtornos de humor, ansiedade e estresse (CID-10 F30–F48) depois de março de 2020?</p>
         <ul class="facts">
@@ -139,19 +138,9 @@
     </div>
   </section>
 
-  <section id="experience">
-    <h2>Experiência</h2>
-    <p class="sub">Onde aprendi o que os números significam para quem os usa.</p>
-    <div class="skills">
-      <div class="glass"><h3>Coordenador Administrativo</h3><p class="meta">Clínica Núcleo Terapêutico · mar/2025 a ago/2026</p><p>Criei indicadores e relatórios em Excel e Power BI para decisões da gestão. Gerenciei o faturamento de convênios (TISS/TUSS), com controle de glosas.</p></div>
-      <div class="glass"><h3>Analista de Laboratório</h3><p class="meta">Dasa · jun/2024 a fev/2025</p><p>Atuei em rotina de cerca de 60 mil exames por dia, com controle de qualidade e metas de prazo. Tratei não conformidades e rastreabilidade de amostras.</p></div>
-      <div class="glass"><h3>Estagiário de Análises Clínicas e Auditoria</h3><p class="meta">HMTJ e CDLAB · jan a jun/2023</p><p>Apoiei auditorias de processo e rastreabilidade em laboratório acreditado (PALC/ONA).</p></div>
-    </div>
-  </section>
-
   <section id="skills">
     <h2>Habilidades</h2>
-    <p class="sub">Dos projetos acima, do meu trabalho e da pós-graduação.</p>
+    <p class="sub">Dos projetos acima e da pós-graduação.</p>
     <div class="skills">
       <div class="glass"><h3>Dados e BI</h3><div class="pills"><span>SQL</span><span>PostgreSQL</span><span>DuckDB</span><span>Python</span><span>pandas</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>VBA</span></div></div>
       <div class="glass"><h3>Análise</h3><div class="pills"><span>R</span><span>ggplot2</span><span>Série temporal interrompida</span><span>Regressão</span><span>PCA e controle de qualidade</span><span>Bulk RNA-seq</span><span>DESeq2 / PyDESeq2</span><span>GSEA</span></div></div>
@@ -178,7 +167,7 @@
 const links=[...document.querySelectorAll('nav a')];
 const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute('aria-current'));map.get(e.target.id)?.setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -50% 0px'});
-['top','about','work','experience','skills','contact'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
+['top','about','work','skills','contact'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
 </script>
 </body>
 </html>
